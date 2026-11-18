@@ -1,0 +1,195 @@
+{
+  "brainstorm-board": {
+    "conclusion": "PASS",
+    "checks": 12,
+    "results": [
+      {
+        "name": "empty workspace root accepts null element chat",
+        "pass": true
+      },
+      {
+        "name": "default surface is an SVG board and one composer, with no data-entry forms",
+        "pass": true
+      },
+      {
+        "name": "conversation alone frames the need, adds ideas/watch-outs and runs host research",
+        "pass": true
+      },
+      {
+        "name": "keyboard note selection sets visible conversation scope",
+        "pass": true
+      },
+      {
+        "name": "agent parks an alternative visibly while retaining its reason",
+        "pass": true
+      },
+      {
+        "name": "a conversational yes approves only the proposed choice and resumes concept creation",
+        "pass": true
+      },
+      {
+        "name": "human SVG Apply inserts an independent document linked to the idea",
+        "pass": true
+      },
+      {
+        "name": "conversation draft survives workspace reload",
+        "pass": true
+      },
+      {
+        "name": "narrow view switches between readable board and conversation without page overflow",
+        "pass": true
+      },
+      {
+        "name": "external agents cannot select directly and stale conversational decisions cannot apply",
+        "pass": true
+      },
+      {
+        "name": "repeated rejected actions pause after two turns and duplicate promises are suppressed",
+        "pass": true
+      },
+      {
+        "name": "single SQLite file preserves SVG board revisions, notes, decisions, transcript and concept",
+        "pass": true
+      }
+    ],
+    "toolCalls": 1
+  },
+  "cards-buckets": {
+    "conclusion": "PASS",
+    "checks": [
+      "twelve cards and count",
+      "expand last card",
+      "preview before commit",
+      "center-based drop and counts",
+      "keyboard decision",
+      "reload keeps identities",
+      "escape cancels",
+      "stale and invalid events rejected",
+      "single-file export/open preserves SVG"
+    ]
+  },
+  "distribution": {
+    "status": "PASS",
+    "checks": [
+      "foreign origin, cross-site fetch, rebound Host and wrong session rejected",
+      "skill discovery and every bundled reference resolve over HTTP",
+      "mock bridge receives scoped SVG; out-of-scope edit rejected; review/apply/undo/redo preserved",
+      "both SQLite seeds valid and free of conversations and accepted commands"
+    ]
+  },
+  "file": {
+    "conclusion": "PASS",
+    "checks": 9,
+    "results": [
+      {
+        "name": "generic shell starts without project-specific framework data",
+        "pass": true
+      },
+      {
+        "name": "same-name SVG imports become independently versioned documents",
+        "pass": true
+      },
+      {
+        "name": "unsafe import is rejected without partial artwork changes",
+        "pass": true
+      },
+      {
+        "name": "stale import cannot append against an outdated head",
+        "pass": true
+      },
+      {
+        "name": "portable database has a versioned schema and raw source assets inside it",
+        "pass": true
+      },
+      {
+        "name": "new project replaces title/tree/context with its own empty dataset",
+        "pass": true
+      },
+      {
+        "name": "loading one file restores the whole independent SVG workspace",
+        "pass": true
+      },
+      {
+        "name": "old workspace context cannot write after a file switch",
+        "pass": true
+      },
+      {
+        "name": "invalid file leaves the active workspace intact",
+        "pass": true
+      }
+    ]
+  },
+  "viewers": [
+    {
+      "channel": "msedge",
+      "status": "PASS",
+      "checks": [
+        "12 cards render",
+        "keyboard inspector",
+        "screenshot"
+      ]
+    },
+    {
+      "channel": "chrome",
+      "status": "PASS",
+      "checks": [
+        "12 cards render",
+        "keyboard inspector",
+        "screenshot"
+      ]
+    }
+  ],
+  "workflow": {
+    "conclusion": "PASS",
+    "results": [
+      "template scaffolds 12 cards and index",
+      "keyboard inspection and destination action",
+      "linked SVG opens existing editor",
+      "handoff and reviewed merge preserve source lineage",
+      "stale action rejected",
+      "single SQLite export/open preserves rooms cards index documents"
+    ]
+  },
+  "depth": {
+    "status": "PASS",
+    "checks": [
+      "restyle preserves card data",
+      "Idea 12 drag changes destination and retains 12 cards"
+    ]
+  },
+  "launcher": {
+    "status": "PASS",
+    "checks": [
+      "two independent launcher instances",
+      "distinct workspace and sandbox identities",
+      "card references resolve after clone",
+      "room mutation works after clone",
+      "seed remains unchanged"
+    ]
+  },
+  "environment": {
+    "date": "2026-11-18",
+    "platform": "Windows",
+    "node": "24.15.0",
+    "playwright": "1.58.2",
+    "npm_audit_vulnerabilities": 0,
+    "skill_validation": "PASS",
+    "portable_source_sweep": "No absolute machine paths, phase_b dependencies, TODO/FIXME or common token patterns"
+  },
+  "extracted_archive": {
+    "status": "PASS",
+    "checks": [
+      "ZIP CRC and all manifest SHA-256 values verified",
+      "extracted outside repository",
+      "clean npm ci",
+      "launcher isolation smoke",
+      "distribution security and scoped-edit suite"
+    ],
+    "runtime_dependencies": "installed from lockfile; Chromium from Playwright cache"
+  },
+  "syntax": {
+    "javascript_files": 25,
+    "python_files": 2,
+    "status": "PASS"
+  }
+}

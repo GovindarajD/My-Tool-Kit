@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": [
+    "two independent launcher instances",
+    "distinct workspace and sandbox identities",
+    "card references resolve after clone",
+    "room mutation works after clone",
+    "seed remains unchanged"
+  ]
+}

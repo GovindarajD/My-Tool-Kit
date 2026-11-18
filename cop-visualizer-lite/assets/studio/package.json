@@ -1,0 +1,16 @@
+{
+  "name": "cop-visualizer-lite",
+  "version": "0.6.1",
+  "private": true,
+  "description": "Portable local SVG and SQLite visualizer with agent skill",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node studio-server.cjs",
+    "test": "node test-workflow.cjs && node test-workspace-file.cjs && node test-interaction-lab.cjs && node test-brainstorm.cjs && node test-depth.cjs && node test-distribution.cjs"
+  },
+  "dependencies": {
+    "playwright": "1.58.2"
+  }
+}

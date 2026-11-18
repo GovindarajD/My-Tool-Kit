@@ -1,0 +1,8 @@
+**/node_modules/
+workspaces/
+assets/studio/runtime/
+assets/studio/evidence/
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+__pycache__/

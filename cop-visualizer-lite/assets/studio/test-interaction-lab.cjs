@@ -1,0 +1,22 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{start}=require('./studio-server.cjs'),{chromium}=require('./browser-runtime.cjs');
+(async()=>{const run=path.join(__dirname,'evidence','cards-buckets-'+Date.now());fs.mkdirSync(run);const app=await start({runtime:run}),browser=await chromium.launch({headless:true});try{
+ const p=await browser.newPage({viewport:{width:1500,height:1200}});await p.goto(app.url+'/interaction-lab');await p.locator('#idea-12').waitFor();
+ const snap=async()=>((await(await fetch(app.url+'/api/interaction-lab')).json()).result);
+ const wait=()=>p.waitForFunction(()=>document.querySelector('#state').textContent.includes('Saved'));
+ assert.equal(await p.locator('[data-card]').count(),12);assert.equal(await p.locator('#bucket-new [data-role=count]').textContent(),'12');
+ await p.locator('#idea-12 [data-role=title]').click();await p.waitForFunction(()=>document.querySelector('#idea-12').dataset.selected==='true');
+ const before=await snap(),box=await p.locator('#idea-12 [data-role=paper]').boundingBox();
+ await p.mouse.move(box.x+70,box.y+25);await p.mouse.down();await p.mouse.move(box.x+440,box.y-80,{steps:15});
+ assert.equal((await snap()).revision,before.revision);
+ await p.mouse.up();await wait();assert.equal(await p.locator('#idea-12').getAttribute('data-bucket-id'),'considering');
+ assert.equal(await p.locator('#bucket-new [data-role=count]').textContent(),'11');
+ await p.locator('#idea-12-to-selected').focus();await p.keyboard.press('Enter');await wait();assert.equal(await p.locator('#idea-12').getAttribute('data-bucket-id'),'selected');
+ const saved=await snap();await p.reload();await p.locator('#idea-12').waitFor();assert.equal(await p.locator('#idea-12').getAttribute('data-bucket-id'),'selected');assert.equal(await p.locator('[data-card]').count(),12);
+ const box2=await p.locator('#idea-1 [data-role=paper]').boundingBox();await p.mouse.move(box2.x+40,box2.y+25);await p.mouse.down();await p.mouse.move(box2.x+350,box2.y+25);await p.keyboard.press('Escape');await p.mouse.up();assert.equal((await snap()).revision,saved.revision);
+ const st=await app.state();const send=c=>fetch(app.url+'/api/interaction-lab/event',{method:'POST',body:JSON.stringify({session:st.workspace.session,...c})}).then(r=>r.json());
+ assert.equal((await send({commandID:'stale',baseRevision:1,objectID:'idea-1',event:'select'})).ok,false);
+ assert.equal((await send({commandID:'invalid',baseRevision:saved.revision,objectID:'idea-1',event:'move',payload:{x:null,y:20}})).ok,false);
+ await p.screenshot({path:path.join(run,'surface.png'),fullPage:true});
+ const bytes=Buffer.from(await(await fetch(app.url+'/api/export')).arrayBuffer());const opened=await(await fetch(app.url+'/api/open',{method:'POST',body:bytes})).json();assert.equal(opened.ok,true,opened.error);assert.equal((await snap()).svg_xml,saved.svg_xml);
+ fs.writeFileSync(path.join(run,'results.json'),JSON.stringify({conclusion:'PASS',checks:['twelve cards and count','expand last card','preview before commit','center-based drop and counts','keyboard decision','reload keeps identities','escape cancels','stale and invalid events rejected','single-file export/open preserves SVG']},null,2));console.log('PASS',run);
+ }finally{await browser.close();await app.close();}})().catch(e=>{console.error(e);process.exitCode=1});

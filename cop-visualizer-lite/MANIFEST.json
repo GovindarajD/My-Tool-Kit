@@ -1,0 +1,281 @@
+{
+  "package": "cop-visualizer-lite",
+  "version": "0.6.1",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 65,
+      "sha256": "31268229d6dcd5a8b6de978a5e177105dd7573bc71b3fd8167dd0732f16ab44a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 140,
+      "sha256": "44e434fd69fefcfb445052b7436a488dcd9c098df50d7ddd01daa9afb1996cdd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5456,
+      "sha256": "3731e54b45b37fe149d6343ad1420dbf3366cbb380daa8e30c191ef2d52635d6"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 6172,
+      "sha256": "4a4b4f5cb2d6f3a9b612901f019095884a48eb281ee8b7aaab19211ac5dde824"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 852,
+      "sha256": "5998553e84e4d04e6f7b1f2984846d48c5e8f2ee58c3e18b01db2dfcb15069bc"
+    },
+    {
+      "path": "assets/studio/brainstorm-board.cjs",
+      "bytes": 4805,
+      "sha256": "0331a7591f4574a2666c649be8a4077b7a0041175244e8edf6cac94ef2cda0e5"
+    },
+    {
+      "path": "assets/studio/brainstorm-ui.js",
+      "bytes": 16914,
+      "sha256": "63aab735be3fbd364a661356e3852be3a4b2b81a232a12797aa7312b59ceb3c5"
+    },
+    {
+      "path": "assets/studio/brainstorm.cjs",
+      "bytes": 26766,
+      "sha256": "f343b18f49be312fd0d9198d576d83300e340f376fe5c06972de6995cfc9585b"
+    },
+    {
+      "path": "assets/studio/browser-runtime.cjs",
+      "bytes": 154,
+      "sha256": "80708e9c2099f88ab7a0386e18ab7f90aa7dd9a04ff05547a5e3b4bdd8a90f56"
+    },
+    {
+      "path": "assets/studio/cards-buckets.cjs",
+      "bytes": 7285,
+      "sha256": "736c089c1a51effd0ffc05a33a85f118a0f45ba5cb6d399c0906eb0855f33fc8"
+    },
+    {
+      "path": "assets/studio/interaction-lab.cjs",
+      "bytes": 2590,
+      "sha256": "ec1c384146c59dc9a928d904284f1840e89f0943bc754366c1688223edbe493d"
+    },
+    {
+      "path": "assets/studio/interaction-lab.css",
+      "bytes": 2023,
+      "sha256": "e26e3b2f78875bb800ef8bb4ccf2ae07008e4c32a44b70c817f39bb876cab67d"
+    },
+    {
+      "path": "assets/studio/interaction-lab.html",
+      "bytes": 806,
+      "sha256": "8aad7962478a1c8770c6f7789c622b75c6a82e190b787ca9e661d659fe26e565"
+    },
+    {
+      "path": "assets/studio/interaction-lab.js",
+      "bytes": 4069,
+      "sha256": "af33d30917735f2aa28b3ffb0905a2f155052a39f217b238343af4d4049df5a2"
+    },
+    {
+      "path": "assets/studio/llm.cjs",
+      "bytes": 4776,
+      "sha256": "e689fb8966cfdf1469a37c2719ba3039e3da73c5b47831e8f22842f0e2daa7bf"
+    },
+    {
+      "path": "assets/studio/package-lock.json",
+      "bytes": 1805,
+      "sha256": "717ca5cdfa208cb61ab2b85484b332d94148aaaa456c7bfd6ac886b083eae3bb"
+    },
+    {
+      "path": "assets/studio/package.json",
+      "bytes": 509,
+      "sha256": "a12a1b731e54522d128348e9715ff1add19a893284e6f012a4ad5d60c33f3a87"
+    },
+    {
+      "path": "assets/studio/proposal-review.js",
+      "bytes": 7094,
+      "sha256": "ed22ec430fb2a61ea3e12a5833698775e992e996d9bb9991f3d9bce08f50087d"
+    },
+    {
+      "path": "assets/studio/research-adapter.cjs",
+      "bytes": 2091,
+      "sha256": "43e3d35fe36a5c8cca2bda5d34f0dbb75c949cf268335c2eb930a9cd33bd8cf7"
+    },
+    {
+      "path": "assets/studio/research-worker.py",
+      "bytes": 1969,
+      "sha256": "00d47db6406739480215999322a6203e5dc72007671689e1bdbdc88af1f2fdd8"
+    },
+    {
+      "path": "assets/studio/studio-server.cjs",
+      "bytes": 40848,
+      "sha256": "140eaec3df891918ab0da5c01e4d7fd396a78b161745ccdbeb654c69cdedc1a8"
+    },
+    {
+      "path": "assets/studio/studio.css",
+      "bytes": 20862,
+      "sha256": "d8357acde69d388450e5b31594c677a6b7c35d57a39daf421357f0563712bd0e"
+    },
+    {
+      "path": "assets/studio/studio.html",
+      "bytes": 9129,
+      "sha256": "adc30d300ceca2b9b1affb204c3d11a4cbf64bd54b8064ce2824f7d6b483403e"
+    },
+    {
+      "path": "assets/studio/studio.js",
+      "bytes": 39493,
+      "sha256": "279236fdbb6902aab0f9d218aa6e0e3088591ee9419f59c1133edf468aba0a1a"
+    },
+    {
+      "path": "assets/studio/svg-profile.cjs",
+      "bytes": 5104,
+      "sha256": "23dd79313c1f2f39ec1c09cfa46734965324b73ce7559da52e11bea3f230a261"
+    },
+    {
+      "path": "assets/studio/svg-tools.cjs",
+      "bytes": 8634,
+      "sha256": "ad6402adede347e5e43e74e9fcd50b0db052744f775098cde3f59dfee98e8a40"
+    },
+    {
+      "path": "assets/studio/test-brainstorm.cjs",
+      "bytes": 12172,
+      "sha256": "cb490a88721e15ba7e8bf3de92b4b751dbfea745535b10941cb275b9734c61e5"
+    },
+    {
+      "path": "assets/studio/test-depth.cjs",
+      "bytes": 1635,
+      "sha256": "0c19779f7f304ed82fe33206990dfa4451aa9a6368b104706ff89b472ba585a2"
+    },
+    {
+      "path": "assets/studio/test-distribution.cjs",
+      "bytes": 4884,
+      "sha256": "d589ee33fc1dd26132d96ff8b8c13d9133299930ad4b36df3b1c8f2aef76bbb7"
+    },
+    {
+      "path": "assets/studio/test-interaction-lab.cjs",
+      "bytes": 3388,
+      "sha256": "88685e44196048b9018c4c578922a2541fde1eb13735afb23e89c202d17378a8"
+    },
+    {
+      "path": "assets/studio/test-viewers.cjs",
+      "bytes": 1370,
+      "sha256": "3c0f72fe250c1d80504ffcedf1c286aefabfe2f472a8efa3c1bee48c1305e0b1"
+    },
+    {
+      "path": "assets/studio/test-workflow.cjs",
+      "bytes": 3946,
+      "sha256": "8afa95afcd2df2633abbeaa27d7635224537258ecc5dab1d2d693ea2432fa47c"
+    },
+    {
+      "path": "assets/studio/test-workspace-file.cjs",
+      "bytes": 4670,
+      "sha256": "2d9a5683c76b8a5bed54884378c4db4f6606fbba1c0cfb4f42dcbfcbd0e97b21"
+    },
+    {
+      "path": "assets/studio/workflow.cjs",
+      "bytes": 14653,
+      "sha256": "f121389f2512c8f33bc6ce676b6ae021dd13f4db0bf059e26da33ba371f08d7b"
+    },
+    {
+      "path": "assets/studio/workflow.css",
+      "bytes": 2417,
+      "sha256": "70f02c3c522db56c09392a6d810409a4442a8a1239eff756295809caa0585e1e"
+    },
+    {
+      "path": "assets/studio/workflow.html",
+      "bytes": 1339,
+      "sha256": "0fc0f86d8eed36fc10141c253fca9269a4e526e93563619824b2aed039b23b48"
+    },
+    {
+      "path": "assets/studio/workflow.js",
+      "bytes": 5596,
+      "sha256": "09fdd5aa94c44532ad0a6cadbe5e4c26b3b3b39c7ab36c437b5527b65186ee33"
+    },
+    {
+      "path": "assets/studio/workspace-structure/migrations/002-workspace-preferences.sql",
+      "bytes": 297,
+      "sha256": "02006859562d450a1ae29c0f5444695ea6707f9b6dc8d5278e3bb4f10d54f236"
+    },
+    {
+      "path": "assets/studio/workspace-structure/migrations/003-brainstorm.sql",
+      "bytes": 2502,
+      "sha256": "a9730c2949ba9d183b432e85abe0aad6ee70a144c66e312f1d399003d963056f"
+    },
+    {
+      "path": "assets/studio/workspace-structure/migrations/004-conversation-board.sql",
+      "bytes": 474,
+      "sha256": "6cdfe3d71d9b42630df864414d2ac64e4ec3a111b964f450e0b64b9a5fcca026"
+    },
+    {
+      "path": "assets/studio/workspace-structure/migrations/005-interaction-surface.sql",
+      "bytes": 694,
+      "sha256": "42589304cdd7d8e4eda8b628e20a5fb9266088b0d4cee75c96914cfc523b24c5"
+    },
+    {
+      "path": "assets/studio/workspace-structure/migrations/006-workflow.sql",
+      "bytes": 1062,
+      "sha256": "29b41c297f0b85548ef159742837922fa1dabb0c6b5d1ee0d0245d5bd43e0286"
+    },
+    {
+      "path": "assets/studio/workspace-structure/schema.sql",
+      "bytes": 8039,
+      "sha256": "ebd36f4d4f9f9d6e934fa477e86fd4e3a714436fe654700fad9e2dd4acd9be97"
+    },
+    {
+      "path": "assets/templates/canvas.sqlite",
+      "bytes": 307200,
+      "sha256": "65b35d8ce372a373a2fbdb84e66db048972b4b68850c4c0833106b5100a52038"
+    },
+    {
+      "path": "assets/templates/reminder.sqlite",
+      "bytes": 323584,
+      "sha256": "cd46a18067818be947606ce7e42d2ab9b5d778f23ff1460a989e3ad77cb4671a"
+    },
+    {
+      "path": "evidence/audit-results.json",
+      "bytes": 5710,
+      "sha256": "2eb45f5972d96482857e790867f1bbeb979928b95e7b4392941743dc784b4127"
+    },
+    {
+      "path": "evidence/cards-chrome.png",
+      "bytes": 209087,
+      "sha256": "54a898c70c6592dc10d087b9f2a707e1cf82c938ddd0198ffb83f544c9f685ce"
+    },
+    {
+      "path": "evidence/launcher-results.json",
+      "bytes": 243,
+      "sha256": "29b39c1a9c5c83e53f33d91badd33943aa3bf4bb2d40bc61c0b93d51e3b65296"
+    },
+    {
+      "path": "references/api.md",
+      "bytes": 4562,
+      "sha256": "c827729caabb4ff25e473291703ca0817c0e7ccf0415ffbd6104f56e285b892a"
+    },
+    {
+      "path": "references/audit.md",
+      "bytes": 9053,
+      "sha256": "b652c41faab98c3e87bb38e3a2983a5c776748dc4dc53fcef7ea1e8916f35336"
+    },
+    {
+      "path": "references/portable.md",
+      "bytes": 2571,
+      "sha256": "56ddca071d14915ca0de982a02f5689513a0ec13200bebbca6127fba8631ef61"
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 2069,
+      "sha256": "04bc1c1f8179735ed2bc1206b844931e01fc1488df73ef81841308a8434d3d6e"
+    },
+    {
+      "path": "scripts/launch.cjs",
+      "bytes": 3642,
+      "sha256": "76d6e46163e8b8e5aa6da8127b91722b67f91056d6adbff15775589ce5c894df"
+    },
+    {
+      "path": "scripts/package.py",
+      "bytes": 2317,
+      "sha256": "40f89f6e1f966997ca3b2c24619b8ee33ec910418e5cfd2fd71dc454449ea6bb"
+    },
+    {
+      "path": "scripts/smoke.cjs",
+      "bytes": 2179,
+      "sha256": "8903c1c3c81bd5f2f01de37b24541fc4398f04d4e619b8ffe1468e58584f09c1"
+    }
+  ]
+}
