@@ -21,7 +21,7 @@ files.sort(key=lambda p:p.relative_to(root).as_posix())
 manifest={'package':'cop-visualizer-lite','version':version,'files':[
     {'path':p.relative_to(root).as_posix(),'bytes':p.stat().st_size,
      'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in files]}
-mp=root/'MANIFEST.json';mp.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+mp=root/'MANIFEST.json';mp.write_bytes((json.dumps(manifest,indent=2)+'\n').encode('utf-8'))
 dist=root/'dist';dist.mkdir(exist_ok=True)
 target=dist/('cop-visualizer-lite-'+version+'.zip')
 with zipfile.ZipFile(target,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
@@ -36,5 +36,5 @@ with zipfile.ZipFile(target) as archive:
         data=archive.read('cop-visualizer-lite/'+row['path'])
         assert len(data)==row['bytes'] and hashlib.sha256(data).hexdigest()==row['sha256']
 checksum=hashlib.sha256(target.read_bytes()).hexdigest()
-(target.with_suffix('.zip.sha256')).write_text(checksum+'  '+target.name+'\n',encoding='utf-8')
+(target.with_suffix('.zip.sha256')).write_bytes((checksum+'  '+target.name+'\n').encode('utf-8'))
 print(json.dumps({'archive':target.name,'files':len(files)+1,'bytes':target.stat().st_size,'sha256':checksum,'verified':True}))

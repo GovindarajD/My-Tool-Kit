@@ -1,6 +1,6 @@
 # COP Visualizer Lite distribution audit
 
-**Date:** 2026-11-18 · **Auditor:** Codex · **Lifecycle:** local prototype distribution, version 0.6.1  
+**Date:** 2026-11-18 · **Auditor:** Codex · **Lifecycle:** local prototype distribution, version 0.6.1
 **Verdict: PASS WITH FINDINGS**
 
 Ready to distribute the skill and local service for the documented single-user prototype. This is not a production, multi-user, unrestricted execution or all-platform qualification. The full multi-room/multi-sandbox vision remains partially implemented.
